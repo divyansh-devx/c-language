@@ -1,4 +1,4 @@
-//Write a C program to swap the v alues of two integer variables (a) uding a temporary variable, and (b) without using any third variable.
+//Write a C program to swap the values of two integer variables (a) uding a temporary variable, and (b) without using any third variable.
 
 
 #include<stdio.h>
